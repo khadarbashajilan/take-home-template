@@ -6,7 +6,7 @@ A stack-neutral workflow for building a take-home assessment in small, verified 
 
 - **For every assessment:** Install Git, configure your commit name and email, and set up a coding agent that can read and edit a local repository, such as Codex CLI or Claude Code.
 - **For GitHub:** Sign in to GitHub to use the template. Install GitHub CLI (`gh`) if you want to create or manage repositories from the terminal.
-- **For a browser demo:** Set up Playwright CLI with a supported browser and connect OpenScreen to your agent for recording and editing.
+- **For a browser demo:** Use [Playwright CLI](https://github.com/microsoft/playwright-cli) with a supported browser to drive the walkthrough. Connect [OpenScreen](https://github.com/getopenscreen/openscreen) to your agent for recording and editing.
 - **For the assessment itself:** Install the runtime, package manager, or database specified by the brief once the stack is agreed.
 
 ## Quick start
