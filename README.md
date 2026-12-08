@@ -1,6 +1,6 @@
 # Take-home assessment template
 
-Start each assessment in a fresh copy. When this scaffold is hosted as a GitHub template, select **Use this template → Create a new repository** and clone the new repository. For a local copy, run this from the directory containing the scaffold:
+If the brief supplies a starter repository, start there. Merge the intake and planning instructions into its existing agent guidance, and add the plan and progress templates where they fit its conventions. For a blank project, start in a fresh copy of this template. When this scaffold is hosted as a GitHub template, select **Use this template → Create a new repository** and clone the new repository. For a local copy, run this from the directory containing the scaffold:
 
 ```sh
 git clone --no-local take-home-template my-assessment
